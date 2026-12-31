@@ -1,134 +1,197 @@
 [
   {
-    "src": "images/gallery/img_001.jpg",
-    "alt": "Team_001",
-    "title": "Team_001",
+    "src": "images/web/gallery/img_001-gross.webp",
+    "small": "images/web/gallery/img_001-480.webp",
+    "medium": "images/web/gallery/img_001-960.webp",
+    "width": 1200,
+    "height": 1600,
+    "alt": "Zwei aus dem Team tragen eine lachende Kollegin quer auf den Armen, dahinter eine Kartbahn",
     "category": "Pitbike"
   },
   {
-    "src": "images/gallery/img_002.jpg",
-    "alt": "Vivi_001",
-    "title": "Vivi_001",
+    "src": "images/web/gallery/img_002-gross.webp",
+    "small": "images/web/gallery/img_002-480.webp",
+    "medium": "images/web/gallery/img_002-960.webp",
+    "width": 1200,
+    "height": 1599,
+    "alt": "Roter Formel-Rennwagen von vorn in einer Halle mit bunt bemalten Wänden",
     "category": "Vivi"
   },
   {
-    "src": "images/gallery/img_003.jpg",
-    "alt": "Team_002",
-    "title": "Team_002",
+    "src": "images/web/gallery/img_003-gross.webp",
+    "small": "images/web/gallery/img_003-480.webp",
+    "medium": "images/web/gallery/img_003-960.webp",
+    "width": 1499,
+    "height": 1548,
+    "alt": "Zwei aus dem Team sitzen sich auf ihren Pitbikes gegenüber und zeigen aufeinander",
     "category": "Pitbike"
   },
   {
-    "src": "images/gallery/img_004.jpg",
-    "alt": "Bikes_001",
-    "title": "Bikes_001",
+    "src": "images/web/gallery/img_004-gross.webp",
+    "small": "images/web/gallery/img_004-480.webp",
+    "medium": "images/web/gallery/img_004-960.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Vier Pitbikes in einer Reihe auf einer nächtlich beleuchteten Kartbahn",
     "category": "Bikes"
   },
   {
-    "src": "images/gallery/img_005.jpg",
-    "alt": "Team_003",
-    "title": "Team_003",
+    "src": "images/web/gallery/img_005-gross.webp",
+    "small": "images/web/gallery/img_005-480.webp",
+    "medium": "images/web/gallery/img_005-960.webp",
+    "width": 1200,
+    "height": 1600,
+    "alt": "Vivien und Marc von hinten auf ihren Pitbikes, Hand in Hand, mit den Nummern 26 und 31 auf dem Rücken",
     "category": "Team"
   },
-    {
-    "src": "images/gallery/img_006.jpg",
-    "alt": "Mischa_001",
-    "title": "Mischa_001",
+  {
+    "src": "images/web/gallery/img_006-gross.webp",
+    "small": "images/web/gallery/img_006-480.webp",
+    "medium": "images/web/gallery/img_006-960.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Mischa auf der Kawasaki in tiefer Schräglage auf der Rennstrecke",
     "category": "Mischa"
   },
-    {
-    "src": "images/gallery/img_007.jpg",
-    "alt": "Mischa_002",
-    "title": "Mischa_002",
+  {
+    "src": "images/web/gallery/img_007-gross.webp",
+    "small": "images/web/gallery/img_007-480.webp",
+    "width": 718,
+    "height": 1094,
+    "alt": "Mischa sitzt mit Helm auf der Kawasaki, dahinter Streckenzaun und blauer Himmel",
     "category": "Mischa"
   },
-    {
-    "src": "images/gallery/img_008.jpg",
-    "alt": "Mischa_003",
-    "title": "Mischa_003",
+  {
+    "src": "images/web/gallery/img_008-gross.webp",
+    "small": "images/web/gallery/img_008-480.webp",
+    "medium": "images/web/gallery/img_008-960.webp",
+    "width": 1280,
+    "height": 853,
+    "alt": "Mischa auf dem Pitbike mit dem Knie am Boden in einer Indoor-Kartbahn",
     "category": "Mischa"
   },
-    {
-    "src": "images/gallery/img_009.jpg",
-    "alt": "Vivi_002",
-    "title": "Vivi_002",
+  {
+    "src": "images/web/gallery/img_009-gross.webp",
+    "small": "images/web/gallery/img_009-480.webp",
+    "medium": "images/web/gallery/img_009-960.webp",
+    "width": 1600,
+    "height": 1184,
+    "alt": "Vivien mit rotem Helm auf dem Motorrad vor einer Graffitiwand",
     "category": "Vivi"
   },
-    {
-    "src": "images/gallery/img_010.jpg",
-    "alt": "Marc_001",
-    "title": "Marc_001",
+  {
+    "src": "images/web/gallery/img_010-gross.webp",
+    "small": "images/web/gallery/img_010-480.webp",
+    "medium": "images/web/gallery/img_010-960.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Marc auf dem Pitbike mit dem Knie am Boden",
     "category": "Marc"
   },
-      {
-    "src": "images/gallery/img_011.jpg",
-    "alt": "Assen_001",
-    "title": "Assen_001",
+  {
+    "src": "images/web/gallery/img_011-gross.webp",
+    "small": "images/web/gallery/img_011-480.webp",
+    "medium": "images/web/gallery/img_011-960.webp",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Leere Strecke in Assen mit blau-weiß-roten Randsteinen unter blauem Himmel",
     "category": "Assen"
   },
-    {
-    "src": "images/gallery/img_012.jpg",
-    "alt": "Assen_002",
-    "title": "Assen_002",
+  {
+    "src": "images/web/gallery/img_012-gross.webp",
+    "small": "images/web/gallery/img_012-480.webp",
+    "medium": "images/web/gallery/img_012-960.webp",
+    "width": 1200,
+    "height": 1600,
+    "alt": "Rotes Ducati-Rennmotorrad auf einem Teppich vor einer Box in Assen",
     "category": "Assen"
   },
-    {
-    "src": "images/gallery/img_013.jpg",
-    "alt": "Vivi_003",
-    "title": "Vivi_003",
+  {
+    "src": "images/web/gallery/img_013-gross.webp",
+    "small": "images/web/gallery/img_013-480.webp",
+    "medium": "images/web/gallery/img_013-960.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "Vivien auf einem grünen Pitbike in Schräglage auf einer Kartbahn im Freien",
     "category": "Vivi"
   },
-    {
-    "src": "images/gallery/img_014.jpg",
-    "alt": "Vivi_004",
-    "title": "Vivi_004",
+  {
+    "src": "images/web/gallery/img_014-gross.webp",
+    "small": "images/web/gallery/img_014-480.webp",
+    "medium": "images/web/gallery/img_014-960.webp",
+    "width": 1920,
+    "height": 1278,
+    "alt": "Vivien übt extreme Schräglage auf einem Motorrad mit Stützausleger",
     "category": "Vivi"
   },
-    {
-    "src": "images/gallery/img_015.jpg",
-    "alt": "Mischa_004",
-    "title": "Mischa_004",
+  {
+    "src": "images/web/gallery/img_015-gross.webp",
+    "small": "images/web/gallery/img_015-480.webp",
+    "medium": "images/web/gallery/img_015-960.webp",
+    "width": 908,
+    "height": 1600,
+    "alt": "Mischa lehnt in Lederkombi an einem roten Geländer und lacht mit einem Bekannten",
     "category": "Mischa"
   },
-    {
-    "src": "images/gallery/img_016.jpg",
-    "alt": "Pascal_001",
-    "title": "Pascal_001",
+  {
+    "src": "images/web/gallery/img_016-gross.webp",
+    "small": "images/web/gallery/img_016-480.webp",
+    "width": 508,
+    "height": 339,
+    "alt": "Pascal fährt auf dem Pitbike durch die dunkle Kartbahn, der Hintergrund ist verwischt",
     "category": "Pascal"
   },
-    {
-    "src": "images/gallery/img_017.jpg",
-    "alt": "Pascal_002",
-    "title": "Pascal_002",
+  {
+    "src": "images/web/gallery/img_017-gross.webp",
+    "small": "images/web/gallery/img_017-480.webp",
+    "medium": "images/web/gallery/img_017-960.webp",
+    "width": 1920,
+    "height": 1280,
+    "alt": "Pascal mit Tempo in der Kurve einer Indoor-Kartbahn",
     "category": "Pascal"
   },
-    {
-    "src": "images/gallery/img_018.jpg",
-    "alt": "Vivi_005",
-    "title": "Vivi_005",
+  {
+    "src": "images/web/gallery/img_018-gross.webp",
+    "small": "images/web/gallery/img_018-480.webp",
+    "medium": "images/web/gallery/img_018-960.webp",
+    "width": 1920,
+    "height": 1280,
+    "alt": "Vivien sitzt mit rotem Helm auf dem Pitbike in der Halle",
     "category": "Vivi"
   },
-    {
-    "src": "images/gallery/img_019.jpg",
-    "alt": "Vivi_006",
-    "title": "Vivi_006",
+  {
+    "src": "images/web/gallery/img_019-gross.webp",
+    "small": "images/web/gallery/img_019-480.webp",
+    "medium": "images/web/gallery/img_019-960.webp",
+    "width": 1920,
+    "height": 1280,
+    "alt": "Vivien zeigt im Halbdunkel mit beiden Daumen auf den Wrong-Way-Schriftzug auf dem Shirt",
     "category": "Vivi"
   },
-    {
-    "src": "images/gallery/img_020.jpg",
-    "alt": "Vivi_007",
-    "title": "Vivi_007",
+  {
+    "src": "images/web/gallery/img_020-gross.webp",
+    "small": "images/web/gallery/img_020-480.webp",
+    "width": 508,
+    "height": 339,
+    "alt": "Vivien mit dem Knie am Boden in einer Kurve der Indoor-Kartbahn",
     "category": "Vivi"
   },
-    {
-    "src": "images/gallery/img_021.jpg",
-    "alt": "Marc_002",
-    "title": "Marc_002",
+  {
+    "src": "images/web/gallery/img_021-gross.webp",
+    "small": "images/web/gallery/img_021-480.webp",
+    "medium": "images/web/gallery/img_021-960.webp",
+    "width": 1920,
+    "height": 1280,
+    "alt": "Marc legt sich auf dem Pitbike neben gelben Reifenstapeln in die Kurve",
     "category": "Marc"
   },
-    {
-    "src": "images/gallery/img_022.jpg",
-    "alt": "Team_004",
-    "title": "Team_004",
+  {
+    "src": "images/web/gallery/img_022-gross.webp",
+    "small": "images/web/gallery/img_022-480.webp",
+    "medium": "images/web/gallery/img_022-960.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": "Vier aus dem Team stehen hinter ihren Straßenmotorrädern auf einem weiten Asphaltplatz",
     "category": "Team"
   }
 ]

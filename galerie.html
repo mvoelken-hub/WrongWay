@@ -1,88 +1,118 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wrong Way Customs | Galerie</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/gallery.css">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie | Wrong Way</title>
+  <meta name="description" content="Fotos von Wrong Way: Pitbikes in der Halle, Schräglage auf der Rennstrecke und das Team neben der Strecke.">
+  <meta name="theme-color" content="#0a0b07">
+
+  <!-- Vorschau beim Teilen (braucht absolute Adressen) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wrong Way">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Galerie | Wrong Way">
+  <meta property="og:description" content="Fotos von Wrong Way: Pitbikes in der Halle, Schräglage auf der Rennstrecke und das Team neben der Strecke.">
+  <meta property="og:url" content="https://wrongway.bike/galerie.html">
+  <meta property="og:image" content="https://wrongway.bike/images/web/vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wrong-Way-Schriftzug vor vier Pitbikes in einer Karthalle">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/web/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="images/web/apple-touch-icon.png">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-900-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/sofia-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-slate-950 text-slate-100" style="font-family: 'Inter', sans-serif;">
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
-    <!-- Header -->
-    <header class="bg-black/60 backdrop-blur sticky top-0 z-50">
-      <div class="max-w-7xl mx-auto flex items-center justify-between p-4 flex-wrap md:flex-nowrap gap-3">
+  <header class="site-header">
+    <a class="site-header__logo" href="index.html">
+      <img src="images/web/logo-wrongway-480.webp" width="480" height="119" alt="Wrong Way, zur Startseite">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu">
+      Menü
+      <span class="menu-toggle__icon" aria-hidden="true"></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="strecken.html">Strecken</a></li>
+        <li><a href="galerie.html" aria-current="page">Galerie</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <!-- Logo -->
-        <a href="index.html" class="flex items-center gap-3 flex-shrink-0">
-          <img
-            src="images/logo.png"
-            alt="Wrong Way Customs Logo"
-            class="h-8 object-contain"
-          />
-          <h1 class="text-xl font-semibold tracking-wide whitespace-nowrap">
-            Wrong Way
-          </h1>
-        </a>
-
-        <!-- Mobile Menu Button -->
-        <button id="menuToggle" class="md:hidden text-white focus:outline-none">
-          ☰
-        </button>
-
-        <!-- Navigation -->
-        <nav
-          id="navMenu"
-          class="hidden w-full md:w-auto md:flex flex-col md:flex-row space-y-3 md:space-y-0 md:space-x-6 text-sm uppercase font-medium tracking-wider transition-all duration-300 ease-in-out"
-        >
-          <a href="index.html" class="hover:text-lime-400 transition-colors">Home</a>
-          <a href="team.html" class="hover:text-lime-400 transition-colors">Team</a>
-          <a href="strecken.html" class="hover:text-lime-400 transition-colors">Strecken</a>
-          <a href="galerie.html" class="text-lime-500">Galerie</a>
-          <a href="kontakt.html" class="hover:text-lime-400 transition-colors">Kontakt</a>
-        </nav>
-      </div>
-    </header>
-
-    <!-- Menu Toggle Script -->
-    <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const menuToggle = document.getElementById('menuToggle');
-      const navMenu = document.getElementById('navMenu');
-      menuToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('hidden');
-      });
-    });
-    </script>
-
-    <!-- Galerie -->
-    <section id="galerie" class="max-w-7xl mx-auto py-20 px-4">
-        <h2 class="text-3xl font-semibold mb-10">Galerie</h2>
-
-        <section id="gallery">
-          <div class="gallery-grid" id="galleryGrid"></div>
-        </section>
-
-        <script src="js/gallery.js" defer></script>
+  <main id="inhalt" tabindex="-1">
+    <section class="page-intro">
+      <h1>Galerie</h1>
+      <p class="lead">Strecke, Halle und alles, was dazwischen passiert.</p>
     </section>
 
-  <!-- Footer -->
-  <footer class="bg-black text-slate-500 text-sm text-center py-6">
-    © 2026 Wrong Way
+    <!-- Filter und Fotos kommen aus data/gallery.json -->
+    <section class="gallery" aria-label="Fotos">
+      <div class="gallery__filter" id="galleryFilter" role="group" aria-label="Fotos filtern"></div>
+      <p class="visually-hidden" id="galleryStatus" role="status"></p>
+      <div class="gallery__grid" id="galleryGrid"></div>
+      <noscript><p class="noscript-note">Für die Galerie muss JavaScript eingeschaltet sein.</p></noscript>
+    </section>
+
+    <!-- Großansicht -->
+    <dialog class="lightbox" id="lightbox" aria-label="Foto in groß">
+      <p class="lightbox__count" id="lightboxCount" aria-live="polite"></p>
+      <button class="lightbox__button lightbox__button--prev" id="prevBtn" type="button" aria-label="Vorheriges Foto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3 6 12l10 9"/></svg>
+      </button>
+      <button class="lightbox__button lightbox__button--next" id="nextBtn" type="button" aria-label="Nächstes Foto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 3 10 9L8 21"/></svg>
+      </button>
+      <button class="lightbox__button lightbox__button--close" id="closeLightbox" type="button" autofocus aria-label="Großansicht schließen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg>
+      </button>
+    </dialog>
+    <script src="js/gallery.js" defer></script>
+
+    <!-- Kontakt -->
+    <section class="contact-band" aria-labelledby="kontakt">
+      <h2 id="kontakt">Melde dich bei uns</h2>
+      <p>Fragen zum Einstieg in den Motorsport? Neugierig auf unsere Events? Oder einfach Lust, uns kennenzulernen? Wir freuen uns über jede Nachricht.</p>
+      <a class="contact-band__mail" href="mailto:info.wrongway@gmail.com">info.wrongway@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="site-footer__logo" href="index.html">
+      <img src="images/web/logo-wrongway.webp" width="982" height="244" alt="Wrong Way, zur Startseite" loading="lazy">
+    </a>
+    <nav aria-label="Fußzeile">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="strecken.html">Strecken</a></li>
+        <li><a href="galerie.html" aria-current="page">Galerie</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__contact">
+      <p>Schreib uns eine Mail:</p>
+      <a class="text-link" href="mailto:info.wrongway@gmail.com">info.wrongway@gmail.com</a>
+    </div>
+    <p class="site-footer__legal">
+      © 2026 Wrong Way
+      <!-- Rechtliches: einblenden, sobald impressum.html und datenschutz.html ausgefüllt sind
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      -->
+    </p>
   </footer>
 
-<!-- Lightbox Overlay -->
-<div id="lightbox" class="fixed inset-0 bg-black/90 hidden items-center justify-center z-50">
-    <button id="closeLightbox" class="absolute top-5 right-8 text-4xl text-white/70 hover:text-white transition-colors">&times;</button>
-
-    <button id="prevBtn" class="absolute left-8 text-5xl text-white/70 hover:text-white transition-colors">&#10094;</button>
-    <button id="nextBtn" class="absolute right-8 text-5xl text-white/70 hover:text-white transition-colors">&#10095;</button>
-
-    <img id="lightboxImage" class="max-h-[90vh] max-w-[90vw] rounded-xl shadow-xl" />
-</div>
-
+  <script src="js/site.js"></script>
 </body>
 </html>

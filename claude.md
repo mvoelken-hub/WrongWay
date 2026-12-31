@@ -2,100 +2,113 @@
 
 ## Projektbeschreibung
 
-Diese Website repräsentiert ein lockeres Motorrad-Fun-Team. Die Mitglieder verbindet die Leidenschaft für gemeinsame Touren, Technik, Abenteuer und die Gemeinschaft unter Motorradfahrern.
+Website des privaten Motorrad-Fun-Race-Teams **Wrong Way** (https://wrongway.bike/). Kein Shop, kein Veranstalter. Besucher sollen sehen, wer wir sind, wo wir fahren und wie sie uns erreichen, und Lust bekommen, das Team kennenzulernen.
 
-Das Ziel der Website ist es, diese Begeisterung authentisch zu vermitteln und gleichzeitig einen modernen, hochwertigen und professionellen Eindruck zu hinterlassen.
+Der Name ist einheitlich „Wrong Way“, nicht „Wrong Way Customs“.
 
-## Designphilosophie
+## Technik und Hosting
 
-* Modernes, klares und aufgeräumtes Design.
-* Hochwertige Optik statt überladener Effekte.
-* Fokus auf gute Lesbarkeit und angenehme Nutzerführung.
-* Großzügige Abstände und konsistente Gestaltung.
-* Mobile-First und vollständig responsive.
-* Dezente Animationen und sanfte Übergänge anstelle von auffälligen Spielereien.
+* Statisches HTML, eigenes CSS, Vanilla JS. **Kein Framework, kein Build-Schritt, kein Backend.**
+* GitHub Pages: Jeder Push auf `main` lädt das gesamte Repository hoch und ist sofort live (`.github/workflows/static.yml`). Workflow und `CNAME` nicht ändern.
+* **Keine Anfragen an fremde Server**: keine CDNs, Tracker, externen Schriften oder Skripte.
+* Nur relative Pfade. Ausnahme: `og:url` und `og:image` brauchen absolute Adressen.
+* **Groß- und Kleinschreibung zählt** auf GitHub Pages, auf Windows nicht. Maßgeblich ist `git ls-files` (Beispiel: `team_marc.JPG`). Neue Dateien klein schreiben, ohne Leerzeichen und Umlaute.
+* Lokal starten: `npx serve -p 3000 .` (auch in `.claude/launch.json`). Die Galerie lädt Daten per `fetch()` und funktioniert nicht über `file://`.
 
-## Farbkonzept
+## Dateien
 
-* **Hintergründe**: `bg-slate-950` (Seitenhintergrund), `bg-slate-900` (Karten), `bg-slate-800` (Karten zweiter Ebene), `bg-black` (Footer/Header)
-* **Akzentfarbe**: Lime-Grün (`lime-500` / `lime-600`) — abgeleitet aus den Farben des Team-Logos. Diese Farbe wird für aktive Nav-Links, Buttons, Startnummer-Badges, Icons und Text-Links verwendet.
-* **Hover auf Nav-Links**: `text-lime-400` (etwas heller als der Akzent)
-* **Fließtext**: `text-slate-100` (Überschriften), `text-slate-300` (normaler Text), `text-slate-400` (sekundärer Text), `text-slate-500` (Labels/Hilfstext)
-* Hoher Kontrast für optimale Lesbarkeit. Keine grellen oder unruhigen Farbkombinationen.
-* Buttons mit Lime-Hintergrund erhalten schwarzen Text (`text-black`) für ausreichenden Kontrast.
+| Datei | Zweck |
+|---|---|
+| `index.html`, `team.html`, `strecken.html`, `galerie.html`, `kontakt.html` | Die fünf Seiten. Dateinamen nicht ändern, damit Links funktionieren. |
+| `impressum.html`, `datenschutz.html` | Noch nicht verlinkt, im Impressum fehlen Angaben (siehe „Rechtliches“) |
+| `css/style.css` | Gesamtes CSS für alle Seiten, Custom Properties ganz oben |
+| `data/team.js` | **Einzige Stelle für alle Team-Angaben** (Teamseite und Vorschau auf der Startseite) |
+| `data/gallery.json` | Fotos der Galerie |
+| `js/site.js` | Menü und Teamvideo |
+| `js/team.js` | Baut Team-Vorschau und Profile aus `data/team.js` |
+| `js/gallery.js` | Fotos, Filter und Großansicht |
+| `fonts/` | Lokale Schriften mit Lizenz (`OFL.txt`) |
+| `images/web/` | Weboptimierte Bilder. Nur diese werden auf den Seiten eingebunden. |
+| `images/gallery/`, `images/team/`, `images/tracks/` | Originale, nicht direkt einbinden |
+| `archiv/` | Nicht mehr benötigte Dateien in ihrer alten Ordnerstruktur. Wird mit veröffentlicht, aber nirgends eingebunden. |
 
-## Typografie
+Header, Menü und Footer sind in jede Seite kopiert. Änderungen daran immer in allen Seiten machen, auch in `impressum.html` und `datenschutz.html`. Die aktive Seite bekommt `aria-current="page"`, im Menü und im Footer.
 
-* **Schriftart**: Inter (Google Fonts, Gewichte 400/500/600/700), eingebunden via `<link>` im `<head>` jeder Seite.
-* Einbindung: `font-family: 'Inter', sans-serif` als inline-style auf `<body>`.
-* Klare Hierarchie: `text-3xl font-semibold` für Seitenüberschriften (`<h2>`), `text-xl font-semibold` für Abschnittsüberschriften (`<h3>`/`<h4>`).
-* Nav-Links: `text-sm uppercase font-medium tracking-wider`.
-* Kurze, prägnante Texte statt langer Absätze.
+**Nichts endgültig löschen.** Was nicht mehr gebraucht wird, kommt nach `archiv/`.
 
-## Aktuelles Seitenlayout
+## Inhalte pflegen
 
-### index.html (Startseite)
-* **Hero**: Zweispaltiges Grid (`md:grid-cols-2`). Links: Video (`videos/team.mp4`) in natürlicher Größe mit `rounded-2xl`. Rechts: Logo, Tagline „Benzin im Blut. Asphalt unter den Rädern.", Lime-Button „Lerne uns kennen".
-* **Über uns**: Zwei Karten (`bg-slate-800 rounded-2xl`) nebeneinander mit Lime-Bullet-Punkten (▸).
+### Team
+In `data/team.js`. Leere Angaben (`''`) erscheinen nicht auf der Seite. Mitglieder ohne jede Angabe bekommen einen randlosen Willkommens-Auftritt mit „Neu“, ab der ersten Angabe wird daraus automatisch ein normales Profil. Für **Lola** gibt es dort einen markierten Block, Startnummer, Bikes, Lieblingsstrecke, Erfahrung, Fun Fact und Foto fehlen noch. Nichts davon erfinden.
 
-### team.html
-* 2-spaltiges Grid (`md:grid-cols-2`) mit 4 Team-Karten.
-* Jede Karte: Foto (`h-72 object-cover`, `style="object-position: center 25%;"` für optimale Gesichtsdarstellung), Name, Startnummer in Lime, strukturierte `<dl>`-Liste mit Labels (Bike, Pitbike, Lieblingsstrecke, Erfahrung, Fun Fact).
+### Galerie
+Eintrag in `data/gallery.json`:
 
-### strecken.html
-* Drei Kategorien (Pitbike, Rennstrecke, Straße) als eigenständige Abschnitte mit `border-t border-slate-800` als Trennlinie.
-* Pitbike und Rennstrecke: **3-spaltiges Grid** (`md:grid-cols-3`) mit Bildkarten (`overflow-hidden`, Bild oben / Text unten).
-* Straße: Einzelne Textkarte.
-* Externe Links in Lime mit `underline`.
+```json
+{
+  "src": "images/web/gallery/img_023-gross.webp",
+  "small": "images/web/gallery/img_023-480.webp",
+  "medium": "images/web/gallery/img_023-960.webp",
+  "width": 1920,
+  "height": 1280,
+  "alt": "Beschreiben, was zu sehen ist",
+  "category": "Pitbike"
+}
+```
 
-### galerie.html
-* Masonry-Layout via `css/gallery.css` (4 Spalten).
-* Bilder werden dynamisch aus `data/gallery.json` per `fetch()` in `js/gallery.js` geladen.
-* **Wichtig**: Die Galerie benötigt einen HTTP-Server — beim direkten Öffnen als `file://` schlägt `fetch()` fehl. Lokal: `npx serve` (konfiguriert in `.claude/launch.json`, Port 3000).
-* Lightbox mit Tastaturnavigation (←/→/Esc) und Klick auf Hintergrund zum Schließen.
+`width` und `height` sind die Maße von `src`. `small` (480 px breit) und `medium` (960 px breit) können fehlen. Eine neue `category` erscheint automatisch als Filter.
 
-### kontakt.html
-* Zentrierte Karte (`max-w-2xl bg-slate-900 rounded-2xl`) mit Überschrift, Erklärungstext und Lime-Button zur E-Mail (`info.wrongway@gmail.com`).
+### Bilder aufbereiten
+WebP, Metadaten entfernt, Ausrichtung übernommen. Beispiel für die 480er-Fassung:
 
-## Assets
+```
+npx sharp-cli -i images/gallery/img_023.jpg -o images/web/gallery/img_023-480.webp --quality 75 rotate -- resize 480
+```
 
-* **Logo**: `images/logo.png` — in allen Headern (`h-8 object-contain`) und im Hero der Startseite. Das Logo hat grün/gelbe Farben, daher wurde Lime als Akzentfarbe gewählt.
-* **Team-Fotos**: `images/team/team_mischa.JPG`, `team_marc.JPG`, `team_pascal.jpg`, `team_vivi.jpg`
-* **Strecken-Bilder**: `images/tracks/kartbahn_meppen.jpg`, `kartbahn_rheine.jpg`, `kartbahn_wuppertal.jpg`, `strecke_assen.jpg`, `strecke_meppen.jpg`, `strecke_oschersleben_2.jpg`
-* **Video**: `videos/team.mp4` (Hero-Abschnitt, Startseite)
-* Keine KI-generierten Platzhalter einführen.
+Große Fassung höchstens 1920 px breit. Im HTML immer `width`, `height` und `alt` angeben. `loading="lazy"` für alles außer Bildern im sichtbaren Startbereich.
 
-## Navigation
+Fotos von Teammitgliedern nur zuschneiden, skalieren und komprimieren, nie inhaltlich verändern. Keine neuen KI-generierten Bilder einführen. Ausnahme ist Lolas Platzhalter, bis ihr Foto da ist.
 
-* Jede Seite hat eine eigene Kopie des Headers.
-* Der aktive Seitenlink erhält die Klasse `text-lime-500` (ohne `hover:`).
-* Alle anderen Links: `hover:text-lime-400 transition-colors`.
-* Mobile: Hamburger-Toggle (`#menuToggle` / `#navMenu`) mit `classList.toggle('hidden')`.
+### Rechtliches
+`datenschutz.html` ist ausgefüllt. `impressum.html` ist noch ein Entwurf, offene Stellen stehen dort in `<mark>`. Beide Seiten erst zusammen freischalten:
 
-## Tech-Stack
+1. Im Impressum den Namen in der `<mark>`-Stelle eintragen, die Anschrift ergänzen (Felder auf Wunsch des Teams vorerst entfernt) und den Entwurfshinweis (`.legal__draft`) löschen. Name und Anschrift stehen nur dort, die Datenschutzseite verweist darauf.
+2. In allen Seiten im Footer den Kommentar um die Links „Impressum“ und „Datenschutz“ entfernen.
 
-* **HTML5**, kein Framework
-* **Tailwind CSS v3** via CDN (`https://cdn.tailwindcss.com`) — JIT-Modus aktiv, arbitrary values funktionieren
-* **Google Fonts**: Inter
-* **Vanilla JS**: nur für Galerie (`js/gallery.js`) und Mobile-Menu (inline `<script>` in jedem HTML)
-* Lokaler Dev-Server: `npx serve` (`.claude/launch.json`)
+Kommt etwas dazu, das Daten überträgt (Formular, Karte, eingebettetes Video, Statistik), muss die Datenschutzerklärung angepasst werden.
+
+## Design
+
+Ausgangspunkt ist das Logo: kursiv, kantig, rissig, Gelbgrün auf Schwarz.
+
+* **Farben** (Custom Properties in `css/style.css`): `--black` #0a0b07 (Grund), `--surface` #14160e (abgesetzte Flächen), `--line` #343828 (Linien), `--text` #f2f4e8, `--text-muted` #b6bba6, `--accent` #c1dc40 (aus dem Logo gemessen), `--accent-light` nur für Hover. **Gelbgrün ist die einzige Akzentfarbe.** Auf Gelbgrün steht Text immer in `--black`.
+* **Schriften**: Überschriften, Startnummern und Mailadresse in Sofia Sans Extra Condensed Black Italic (`--font-display`), Überschriften in Großbuchstaben und eng gesetzt. Fließtext in Sofia Sans (`--font-body`).
+* **Fotos tragen die Seite**: groß, randlos, mit schmaler Fuge (`--seam`) aneinander. Keine abgerundeten Karten, keine Schatten, keine Rahmen um Bilder.
+* **Schrägen sparsam**: Buttons und Filter (`skewX(-10deg)`), Video, Profilfotos und der Teamstreifen am Desktop. Nicht auf weitere Elemente ausdehnen.
+* **Startnummern** sind das wiederkehrende Element und immer groß in Gelbgrün.
+* **Gelbgrüne Fläche** nur für den Kontaktaufruf (`.contact-band`), einmal pro Seite.
+* **Tagline im Hero** (`.lockup`): Die Zeilen sind über `cqi` auf gleiche Breite gesetzt. Bei Textänderungen die Teiler in `.lockup__line--1` bis `--3` und `.lockup__wrap` neu bestimmen.
+* **Logo**: `images/web/logo-wrongway-480.webp` im Header, `logo-wrongway.webp` im Footer. Zugeschnitten aus `images/logo.png`, Schriftzug unverändert.
+* **Bewegung** nur unter `prefers-reduced-motion: no-preference`. Das Teamvideo startet dann nicht von selbst und hat immer einen Pause-Knopf.
+
+### Umbruchpunkte
+Mobile zuerst. `48rem` (768 px): Menü ausgeklappt, zweispaltige Abschnitte. `64rem` (1024 px): volle Desktop-Anordnung. Prüfen in 375, 768 und 1440 px, zusätzlich 320 und 1920 px.
+
+## Seiten
+
+* **Startseite**: Hero-Foto mit Tagline und zwei Buttons, Über uns mit Teamvideo (`videos/team-web.mp4`, ohne Ton), Team-Vorschau, Einstieg zu Pitbike / Rennstrecke / Straße, Bildauswahl, Kontaktaufruf.
+* **Team**: Gruppenfoto, danach ein Profil pro Person über volle Breite, abwechselnd links und rechts. Dadurch bleibt keine Karte übrig, egal wie viele Mitglieder es sind.
+* **Strecken**: Übersicht nach Orten mit Sprungmarken (`#pitbike`, `#rennstrecke`, `#strasse`), danach je Kategorie ein großes Foto und die Orte als Liste. Die Illustrationen der Strecken bewusst klein halten.
+* **Galerie**: Filter nach `category`, 2 / 3 / 4 Spalten, Großansicht als `<dialog>` mit Pfeiltasten, Esc und Wischen.
+* **Kontakt**: E-Mail an `info.wrongway@gmail.com`, kein Formular.
+* **Impressum, Datenschutz**: reine Textseiten (`.legal`), `noindex`.
+
+Jede Seite hat eigenen Titel (`Seitenname | Wrong Way`), Meta-Description, Open-Graph-Angaben, Favicon und genau eine `h1`.
+
+## Barrierefreiheit
+
+Semantisches HTML, sichtbarer Fokus, Skip-Link, Menü per Tastatur bedienbar (Esc schließt), beschreibende Alt-Texte statt Dateinamen, Kontrast mindestens 4,5:1 für Text.
 
 ## Inhaltlicher Stil
 
-Der Schreibstil soll freundlich, authentisch, sympathisch und leicht humorvoll sein, ohne ins Alberne abzurutschen. Texte sollen Begeisterung für das Motorradfahren vermitteln und Besucher willkommen heißen.
-
-## UX-Richtlinien
-
-* Weniger ist mehr.
-* Einheitliche Komponenten verwenden (Karten immer `bg-slate-900 rounded-2xl p-6 shadow-lg`).
-* Ausreichend Weißraum: Sektionen mindestens `py-20`.
-* Animationen nur einsetzen, wenn sie den Nutzer unterstützen (`transition-colors` auf Links/Buttons).
-* Performance und Barrierefreiheit berücksichtigen.
-
-## Kreative Freiheit
-
-Bei Unsicherheiten soll Claude eigenständig professionelle Designentscheidungen treffen und sich an modernen Webdesign-Standards orientieren, anstatt eine minimalistische oder improvisiert wirkende Lösung zu wählen.
-
-## Ziel
-
-Die Website soll den Eindruck vermitteln, dass hinter dem Motorrad-Team eine engagierte, freundliche und gut organisierte Gemeinschaft steht. Besucher sollen Lust bekommen, die Touren anzusehen, mehr über das Team zu erfahren und Teil der Community zu werden.
+Freundlich, authentisch, sympathisch und leicht humorvoll, ohne ins Alberne abzurutschen. Kurze Texte, direkte Ansprache mit „du“. Keine Termine, Sponsoren, Erfolge oder Zahlen erfinden. Fakten zu Personen, Bikes, Startnummern und Strecken nur nach Angabe des Teams ändern.
